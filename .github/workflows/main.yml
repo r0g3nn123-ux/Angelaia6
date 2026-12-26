@@ -1,0 +1,14 @@
+Angela/
+├── app/
+│   ├── src/
+│   │   └── main/
+│   │       ├── AndroidManifest.xml
+│   │       └── java/
+│   │           └── com/angela/assistant/
+│   │               └── MainActivity.kt
+│   └── build.gradle
+├── build.gradle
+├── settings.gradle
+└── .github/
+    └── workflows/
+        └── android.yml
